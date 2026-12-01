@@ -1,0 +1,17 @@
+# Secrets and environment files
+.env
+.env.*
+
+# Logs and temporary lab data
+*.log
+data/
+volumes/
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+
+# Python / Node cache (for later container build labs)
+__pycache__/
+*.py[cod]
+node_modules/
