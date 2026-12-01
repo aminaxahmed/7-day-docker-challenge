@@ -64,7 +64,7 @@ Checking that the Docker service is running and healthy.
 ### Commands Run
 `docker images`: Listed images stored locally on my machine.
 
-![docker-images-output](assets/docker-image-output.png)
+![docker-images-output](assets/docker-images-output.png)
 
 `docker ps -a`: Listed all containers (running and stopped).
 
