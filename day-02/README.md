@@ -1,4 +1,4 @@
-# Day 2: Build Your Own Whale 🐳 - Custom Image with Dockerfile
+# Day 2: Custom Image with Dockerfile
 
 ## Objectives
 
