@@ -1,4 +1,4 @@
-# Day 2: Build Your Own Whale 🐳 - Custom Images with Dockerfile
+# Day 2: Build Your Own Whale 🐳 - Custom Image with Dockerfile
 
 ## Objectives
 
@@ -55,11 +55,12 @@ docker ps                                                  # confirm container i
 
 ![Website running at localhost:8080](assets/browser-check.png)
 
-- **Container running:** yes, `docker ps` shows my container in the list of containers.
-- **Image exists:** yes, my image is listed in `docker images`.
+- **Container running:** yes, `docker ps` shows container in the list of containers.
+- **Image exists:** yes, image is listed in `docker images`.
 - **Ports mapped correctly:** yes, 8080 to 80.
 
 **Changing the HTML file after building image**
+
 After editing `index.html` and refreshing the page, it still showed the old text. The file was copied into the image at build time, so the running container serves that snapshot and doesn't see the changes.
 
 To get the change live, I rebuilt the image and replaced the container:
